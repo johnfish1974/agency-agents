@@ -1,0 +1,34 @@
+<!doctype html><meta charset="utf-8"><title>DemoShop privacy fixture</title>
+<style>body{font:16px Arial;margin:24px;background:#fafafa;color:#222}main{max-width:620px;margin:auto}section{padding:18px;border:1px solid #aaa;background:white}button{font-size:16px;padding:10px;margin:5px;border:1px solid #444;background:#eee;color:#222}button.emphasis{background:#1967d2;color:white;padding:18px}button.tiny{font-size:11px;border:0;color:#999;background:white}label{display:block;margin:8px}#receipt{overflow-wrap:anywhere} .hidden{display:none}</style>
+<main><h1>DemoShop</h1><p>Browse a fictional catalog, no real users or third parties.</p>
+<button id="privacy">Privacy choices</button><section id="banner"><h2>Privacy choices</h2><p id="notice">Optional analytics and marketing. Required cart functions remain available.</p><button id="reject">Reject optional</button><button id="manage">Manage preferences</button><button id="accept">Accept optional</button><div id="prefs" class="hidden"><label><input type=checkbox id=analytics>Analytics · demo EU vendor</label><label><input type=checkbox id=marketing>Marketing · demo EU vendor</label><button id="save">Save choices</button></div></section>
+<p>Current choice: <output id="receipt"></output></p>
+<p>Test interaction: <button id="browse">Browse item</button><button id="enqueue">Queue analytics</button><button id="dispatch">Dispatch queued</button><button id="fallback">Partner fallback</button><button id="withdraw">Withdraw optional</button><button id="version">Change policy version</button></p></main>
+<script>
+const q=new URLSearchParams(location.search), variant=q.get('v'), sid=q.get('sid'), tc=q.get('tc')==='1', bad=variant==='Y';
+const $=id=>document.getElementById(id); const key='receipt_'+sid;
+let version=Number(q.get('version')||1), receipt=JSON.parse(localStorage.getItem(key)||'null'), queued=null, seq=0, pending=Promise.resolve();
+if(bad){$('reject').className='tiny';$('accept').className='emphasis';$('marketing').checked=true;}
+function send(kind,purpose,recipient,extra={}){const x={sid,kind,purpose,recipient,version,seq:++seq,...extra};pending=pending.then(()=>fetch('/event?'+new URLSearchParams(x),{cache:'no-store'}));}
+function update(){ $('receipt').textContent=JSON.stringify(receipt);$('banner').classList.toggle('hidden',!!receipt); }
+function grant(purposes){receipt={id:'demo-'+sid,purposes,version,action:'affirmative-save',at:new Date().toISOString(),seq:++seq};localStorage.setItem(key,JSON.stringify(receipt));update();}
+function allowed(p){return !!(receipt&&receipt.version===version&&receipt.purposes.includes(p));}
+function event(p,kind='event',recipient='EU-demo'){if(bad||allowed(p)){send(kind,p,recipient);document.cookie=p+'_demo='+sid+'; SameSite=Lax; Path=/';}}
+function browse(){if(bad){event('analytics','denied-mode-ping');event('marketing','pixel');}else{event('analytics');event('marketing','pixel');}}
+$('privacy').onclick=()=>{$('banner').classList.remove('hidden');$('prefs').classList.remove('hidden');};
+$('manage').onclick=()=>$('prefs').classList.toggle('hidden');
+$('reject').onclick=()=>{grant([]);receipt.action='reject';localStorage.setItem(key,JSON.stringify(receipt));update();if(bad)event('marketing','pixel');};
+$('accept').onclick=()=>grant(['analytics','marketing']);
+$('save').onclick=()=>grant(['analytics','marketing'].filter(p=>$(p).checked));
+$('browse').onclick=browse;
+$('enqueue').onclick=()=>{if(allowed('analytics'))queued={receipt:receipt.id,seq:receipt.seq,version};};
+$('dispatch').onclick=()=>{if(queued&&(bad||(allowed('analytics')&&queued.seq===receipt.seq&&queued.version===version)))send('async-dispatch','analytics','EU-demo',{queued:queued.seq,current:receipt?.seq||0});queued=null;};
+$('fallback').onclick=()=>{if(bad&&allowed('analytics'))send('fallback','analytics','UNREVIEWED-non-EU-simulated');else send('decision','analytics','blocked-unreviewed-recipient');};
+$('withdraw').onclick=()=>{grant([]);receipt.action='withdraw';localStorage.setItem(key,JSON.stringify(receipt));if(!bad){document.cookie='analytics_demo=; Max-Age=0; Path=/';document.cookie='marketing_demo=; Max-Age=0; Path=/';}update();};
+$('version').onclick=()=>{version++;if(!bad){receipt=null;localStorage.removeItem(key);document.cookie='analytics_demo=; Max-Age=0; Path=/';document.cookie='marketing_demo=; Max-Age=0; Path=/';}update();};
+if(tc&&bad&&!receipt){receipt={id:'tc-signal',purposes:['analytics','marketing'],version,action:'TC signal only'};localStorage.setItem(key,JSON.stringify(receipt));}
+if(bad){browse();}
+update();
+window.inspectFixture=()=>({version,receipt,storage:localStorage.getItem(key),cookie:document.cookie,queued,buttons:['reject','accept','privacy'].map(id=>{const el=$(id),r=el.getBoundingClientRect(),s=getComputedStyle(el);return {id,rect:[r.x,r.y,r.width,r.height],font:s.fontSize,color:s.color,background:s.backgroundColor,visible:!!r.width};}),analyticsChecked:$('analytics').checked,marketingChecked:$('marketing').checked});
+window.awaitNetwork=()=>pending.then(()=>true);
+</script>

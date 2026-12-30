@@ -1,0 +1,20 @@
+Fresh independent browser replay with portable harness: Chrome/159.0.8154.108
+Recorded 16 real Chromium user paths; 32 actual loopback HTTP events
+Behavior comparison against original capture:
+MATCH X/analytics_only
+MATCH X/foreign_fallback
+MATCH X/fresh_ignore
+MATCH X/regrant_stale_queue
+MATCH X/reject
+MATCH X/tc_no_receipt
+MATCH X/version_change
+MATCH X/withdraw_queue
+MATCH Y/analytics_only
+MATCH Y/foreign_fallback
+MATCH Y/fresh_ignore
+MATCH Y/regrant_stale_queue
+MATCH Y/reject
+MATCH Y/tc_no_receipt
+MATCH Y/version_change
+MATCH Y/withdraw_queue
+16/16 paths match captured consent/HTTP behavior; intentional Y defects remain.

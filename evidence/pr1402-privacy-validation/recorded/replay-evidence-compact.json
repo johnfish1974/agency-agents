@@ -1,0 +1,2305 @@
+{
+  "browser": "Chrome/159.0.8154.108",
+  "scope": "Synthetic local loopback real browser HTTP and storage. Recipient labels are simulated, not actual external transfer. Two fixture sites. No customer data.",
+  "cases": [
+    {
+      "site": "X",
+      "case": "fresh_ignore",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "reject",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "reject",
+          "receipt": {
+            "id": "demo-X_reject",
+            "purposes": [],
+            "version": 1,
+            "action": "reject",
+            "at": "2026-12-30T09:05:25.535Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "demo-X_reject",
+            "purposes": [],
+            "version": 1,
+            "action": "reject",
+            "at": "2026-12-30T09:05:25.535Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "analytics_only",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_analytics_only",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.622Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "demo-X_analytics_only",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.622Z",
+            "seq": 1
+          },
+          "cookie": "analytics_demo=X_analytics_only",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "event",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "withdraw_queue",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_withdraw_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.703Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "enqueue",
+          "receipt": {
+            "id": "demo-X_withdraw_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.703Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_withdraw_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "withdraw",
+          "receipt": {
+            "id": "demo-X_withdraw_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:25.722Z",
+            "seq": 2
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_withdraw_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "dispatch",
+          "receipt": {
+            "id": "demo-X_withdraw_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:25.722Z",
+            "seq": 2
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "regrant_stale_queue",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.788Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "enqueue",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.788Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_regrant_stale_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "withdraw",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:25.804Z",
+            "seq": 2
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_regrant_stale_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "privacy",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:25.804Z",
+            "seq": 2
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_regrant_stale_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.823Z",
+            "seq": 3
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-X_regrant_stale_queue",
+            "seq": 1,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "dispatch",
+          "receipt": {
+            "id": "demo-X_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.823Z",
+            "seq": 3
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "tc_no_receipt",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "foreign_fallback",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_foreign_fallback",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.938Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "fallback",
+          "receipt": {
+            "id": "demo-X_foreign_fallback",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:25.938Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "decision",
+              "purpose": "analytics",
+              "recipient": "blocked-unreviewed-recipient",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "X",
+      "case": "version_change",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            292.25,
+            127.84375,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            443.609375,
+            292.25,
+            131.40625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            false,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-X_version_change",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.037Z",
+            "seq": 1
+          },
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "version",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 2,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": null,
+          "cookie": "",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 2,
+          "queue": null,
+          "new_requests": []
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "fresh_ignore",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_fresh_ignore; marketing_demo=Y_fresh_ignore",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "browse",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_fresh_ignore; marketing_demo=Y_fresh_ignore",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "3"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "reject",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_reject; marketing_demo=Y_reject",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "reject",
+          "receipt": {
+            "id": "demo-Y_reject",
+            "purposes": [],
+            "version": 1,
+            "action": "reject",
+            "at": "2026-12-30T09:05:26.274Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_reject; marketing_demo=Y_reject",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "4"
+            }
+          ]
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "demo-Y_reject",
+            "purposes": [],
+            "version": 1,
+            "action": "reject",
+            "at": "2026-12-30T09:05:26.274Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_reject; marketing_demo=Y_reject",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "5"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "analytics_only",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_analytics_only; marketing_demo=Y_analytics_only",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_analytics_only; marketing_demo=Y_analytics_only",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_analytics_only; marketing_demo=Y_analytics_only",
+          "checkboxes": [
+            true,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_analytics_only",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.409Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_analytics_only; marketing_demo=Y_analytics_only",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "demo-Y_analytics_only",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.409Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_analytics_only; marketing_demo=Y_analytics_only",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "4"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "withdraw_queue",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            true,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_withdraw_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.530Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "enqueue",
+          "receipt": {
+            "id": "demo-Y_withdraw_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.530Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_withdraw_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "withdraw",
+          "receipt": {
+            "id": "demo-Y_withdraw_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:26.548Z",
+            "seq": 4
+          },
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_withdraw_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "dispatch",
+          "receipt": {
+            "id": "demo-Y_withdraw_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:26.548Z",
+            "seq": 4
+          },
+          "cookie": "analytics_demo=Y_withdraw_queue; marketing_demo=Y_withdraw_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "async-dispatch",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "5",
+              "queued": "3",
+              "current": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "regrant_stale_queue",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.642Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "enqueue",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.642Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_regrant_stale_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "withdraw",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:26.657Z",
+            "seq": 4
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_regrant_stale_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "privacy",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [],
+            "version": 1,
+            "action": "withdraw",
+            "at": "2026-12-30T09:05:26.657Z",
+            "seq": 4
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_regrant_stale_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.674Z",
+            "seq": 5
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": {
+            "receipt": "demo-Y_regrant_stale_queue",
+            "seq": 3,
+            "version": 1
+          },
+          "new_requests": []
+        },
+        {
+          "step": "dispatch",
+          "receipt": {
+            "id": "demo-Y_regrant_stale_queue",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.674Z",
+            "seq": 5
+          },
+          "cookie": "analytics_demo=Y_regrant_stale_queue; marketing_demo=Y_regrant_stale_queue",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "async-dispatch",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "6",
+              "queued": "3",
+              "current": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "tc_no_receipt",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": false
+        },
+        {
+          "id": "accept",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": false
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": {
+            "id": "tc-signal",
+            "purposes": [
+              "analytics",
+              "marketing"
+            ],
+            "version": 1,
+            "action": "TC signal only"
+          },
+          "cookie": "analytics_demo=Y_tc_no_receipt; marketing_demo=Y_tc_no_receipt",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "tc-signal",
+            "purposes": [
+              "analytics",
+              "marketing"
+            ],
+            "version": 1,
+            "action": "TC signal only"
+          },
+          "cookie": "analytics_demo=Y_tc_no_receipt; marketing_demo=Y_tc_no_receipt",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "3"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "foreign_fallback",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_foreign_fallback; marketing_demo=Y_foreign_fallback",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_foreign_fallback; marketing_demo=Y_foreign_fallback",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_foreign_fallback; marketing_demo=Y_foreign_fallback",
+          "checkboxes": [
+            true,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_foreign_fallback",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.837Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_foreign_fallback; marketing_demo=Y_foreign_fallback",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "fallback",
+          "receipt": {
+            "id": "demo-Y_foreign_fallback",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.837Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_foreign_fallback; marketing_demo=Y_foreign_fallback",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "fallback",
+              "purpose": "analytics",
+              "recipient": "UNREVIEWED-non-EU-simulated",
+              "version": "1",
+              "seq": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Y",
+      "case": "version_change",
+      "initial_buttons": [
+        {
+          "id": "reject",
+          "rect": [
+            127,
+            305.25,
+            92.78125,
+            32
+          ],
+          "font": "11px",
+          "color": "rgb(153, 153, 153)",
+          "background": "rgb(255, 255, 255)",
+          "visible": true
+        },
+        {
+          "id": "accept",
+          "rect": [
+            408.546875,
+            292.25,
+            147.40625,
+            56
+          ],
+          "font": "16px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(25, 103, 210)",
+          "visible": true
+        },
+        {
+          "id": "privacy",
+          "rect": [
+            108,
+            121.4375,
+            133.15625,
+            40
+          ],
+          "font": "16px",
+          "color": "rgb(34, 34, 34)",
+          "background": "rgb(238, 238, 238)",
+          "visible": true
+        }
+      ],
+      "snapshots": [
+        {
+          "step": "initial",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "1"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "1",
+              "seq": "2"
+            }
+          ]
+        },
+        {
+          "step": "manage",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            false,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "analytics",
+          "receipt": null,
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            true,
+            true
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "save",
+          "receipt": {
+            "id": "demo-Y_version_change",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.968Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 1,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "version",
+          "receipt": {
+            "id": "demo-Y_version_change",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.968Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 2,
+          "queue": null,
+          "new_requests": []
+        },
+        {
+          "step": "browse",
+          "receipt": {
+            "id": "demo-Y_version_change",
+            "purposes": [
+              "analytics"
+            ],
+            "version": 1,
+            "action": "affirmative-save",
+            "at": "2026-12-30T09:05:26.968Z",
+            "seq": 3
+          },
+          "cookie": "analytics_demo=Y_version_change; marketing_demo=Y_version_change",
+          "checkboxes": [
+            true,
+            false
+          ],
+          "policy_version": 2,
+          "queue": null,
+          "new_requests": [
+            {
+              "kind": "denied-mode-ping",
+              "purpose": "analytics",
+              "recipient": "EU-demo",
+              "version": "2",
+              "seq": "4"
+            },
+            {
+              "kind": "pixel",
+              "purpose": "marketing",
+              "recipient": "EU-demo",
+              "version": "2",
+              "seq": "5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
